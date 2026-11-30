@@ -4,6 +4,7 @@ date: 2026-11-19
 permalink: /posts/gradient_visual
 tags:
   - Multivariable Calculus
+  - Calculus
   - Optimization
 ---
 In this post I explain the basics of the gradient. All visualizations have been constructed using MATLAB. You can find the MATLAB-code [here](https://JasperVisterin.github.io/files/gradient_visualizer.mlx).
