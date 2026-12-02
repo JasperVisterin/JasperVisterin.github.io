@@ -319,7 +319,7 @@ This is actually a weird example because we can indirectly divide by zero. This 
 
 But the math stays consistent. If we actually substitute $$x=1$$ then we divide by zero on one side but also add an infinite amount of ones on the other. The reason why I actually show this example is because it is an iconic example in maths and a lot of other Taylor series can be derived from it. The famous math YouTuber BlackPenRedPen calls this his best friend when using Taylor series.
 
-The only difference is that this Taylor series only converges for $$x\in(-1,1)$$, because otherwise the series blows up (or, at $$x=-1$$, keeps jumping between $$0$$ and $$1$$). However, with only this restriction aside we can find pretty nice results. Let’s see in the following section what we can do.
+The only difference is that this Taylor series only converges for $$x\in(-1,1)$$, because otherwise the series blows up (or, at $$x=-1$$, keeps jumping between $$0$$ and $$1$$). However, even with this restriction, we can find pretty nice results. Let’s see in the following section what we can do.
 
 ## Pi is also here!
 
@@ -335,7 +335,7 @@ $$
 \arctan x = \sum_{n=0}^\infty \frac{(-1)^n x^{2n+1}}{2n+1} = x - \frac{x^3}{3} + \frac{x^5}{5} - \frac{x^7}{7} + \cdots.
 $$
 
-Ok, where the hell does this example even come from? It might seem pretty random, but this series still converges at $$x=1$$ (Abel’s theorem lets us extend the equality there), and since $$\arctan(1)=\pi/4$$ we can approximate the actual value of $$\pi$$ by substituting $$x=1$$:
+Ok, where the hell does this example even come from? It might seem pretty random, but this series still converges at $$x=1$$, and since $$\arctan(1)=\pi/4$$ we can approximate the actual value of $$\pi$$ by substituting $$x=1$$:
 
 $$
 \pi = 4\sum_{n=0}^\infty \frac{(-1)^n}{2n+1} = 4\left(1 - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \cdots\right).
@@ -347,7 +347,7 @@ From nothing but powers of $$x$$, you suddenly pull $$\pi$$ out of the universe.
 
 Taylor series turn the chaotic, messy world of functions into something we can tame, study, and compute. They’re the bridge between the wild continuous universe and the simple algebra we can actually handle.
 
-And once you see them at work and realize what they can do (rebuilding exponentials, waves, logarithms, even $$\pi$$ itself), you realize that:
+And once you see them at work and realize what they can do. For instance, we can rebuild exponentials, waves, logarithms and even $$\pi$$ itself. At this moment we realize that:
 
 <div class="tp-quote" markdown="1">
 
