@@ -95,3 +95,5 @@ This means that in every field of exact science, you can use the language of mat
 You just need to pick a real-world challenge, mathematics will provide you an answer.
 
 </div>
+
+Fun fact: my profile picture was taken next to Pythagoras himself, or at least his bust, at the Capitoline Museum in Rome. Stop by and say hi. He's been waiting 2,500 years for someone to appreciate his right angles. Also, he does not ask you to prove anything.
