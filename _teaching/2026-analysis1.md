@@ -20,4 +20,7 @@ Slides
 - [Exercise Session 5](https://JasperVisterin.github.io/files/Oefenzitting 5.pptx)
 - [Exercise Session 6](https://JasperVisterin.github.io/files/Oefenzitting 6.pptx)
 - [Exercise Session 7](https://JasperVisterin.github.io/files/Oefenzitting 7.pptx)
+- [Exercise Session 8](https://JasperVisterin.github.io/files/Oefenzitting 8.pptx)
 - [Blog Post Gradient](https://JasperVisterin.github.io/posts/gradient_visual)
+- [Blog Post Taylor-series](https://JasperVisterin.github.io/posts/taylor_series)
+- [Blog Post Limits](https://JasperVisterin.github.io/posts/wild_limits)
