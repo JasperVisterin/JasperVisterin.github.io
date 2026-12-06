@@ -66,7 +66,7 @@ redirect_from:
     </div>
     <div class="cv-org"><i class="fas fa-university" aria-hidden="true"></i>KU Leuven</div>
     <ul class="cv-details">
-      <li><i class="fas fa-trophy" aria-hidden="true"></i> Best Student of the Dutch-language version of the Master's Programme</li>
+      <li><i class="fas fa-trophy" aria-hidden="true"></i> Best Student of Master Programme Wiskundige Ingenieurstechnieken</li>
       <li><i class="fas fa-plane" aria-hidden="true"></i> Erasmus exchange at Chalmers University of Technology, Sweden (Fall 2023)</li>
     </ul>
   </div>
