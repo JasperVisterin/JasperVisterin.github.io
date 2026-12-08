@@ -1,11 +1,11 @@
 ---
-title: "Numerical Approximation with Application in Data Science Spring 2026"
+title: "Numerical Approximation with Application in Data Science, Spring 2026"
 collection: teaching
 type: "Bachelor"
-permalink: /teaching/numapprox-2026
+permalink: /teaching/numapprox-2526
 venue: "KU Leuven"
 date: 2026-02-18
 location: "Leuven, BE"
 ---
 
-Developed the Course Project and delivered guidance to students working on the Project
+Designed the course project, guided students through its development, and reviewed, corrected, and gave feedback on their submissions.

@@ -1,5 +1,5 @@
 ---
-title: "Analysis Part I Fall 2026"
+title: "Analysis Part I, Fall 2026"
 collection: teaching
 type: "Bachelor"
 permalink: /teaching/analysis-2026
