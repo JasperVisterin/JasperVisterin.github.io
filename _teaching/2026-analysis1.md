@@ -13,6 +13,7 @@ Exercise sessions
 This material is from the Analysis Part 1 (B-KUL-H01A0B) exercise sessions. It is for private use only.
 
 Slides
+- [EPIC POST](https://jaspervisterin.github.io/posts/9-december)
 - [Exercise Session 1](https://JasperVisterin.github.io/files/Oefenzitting 1.pptx)
 - [Exercise Session 2](https://JasperVisterin.github.io/files/Oefenzitting 2.pptx)
 - [Exercise Session 3](https://JasperVisterin.github.io/files/Oefenzitting 3.pptx)
@@ -21,7 +22,7 @@ Slides
 - [Exercise Session 6](https://JasperVisterin.github.io/files/Oefenzitting 6.pptx)
 - [Exercise Session 7](https://JasperVisterin.github.io/files/Oefenzitting 7.pptx)
 - [Exercise Session 8](https://JasperVisterin.github.io/files/Oefenzitting 8.pptx)
-- [TEASER](https://jaspervisterin.github.io/posts/teaser)
+- [EPIC POST](https://jaspervisterin.github.io/posts/9-december)
 - [Blog Post Gradient](https://JasperVisterin.github.io/posts/gradient_visual)
 - [Blog Post Taylor-series](https://JasperVisterin.github.io/posts/taylor_series)
 - [Blog Post Limits](https://JasperVisterin.github.io/posts/wild_limits)
