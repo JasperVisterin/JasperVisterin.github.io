@@ -22,6 +22,7 @@ Slides
 - [Exercise Session 6](https://JasperVisterin.github.io/files/Oefenzitting 6.pptx)
 - [Exercise Session 7](https://JasperVisterin.github.io/files/Oefenzitting 7.pptx)
 - [Exercise Session 8](https://JasperVisterin.github.io/files/Oefenzitting 8.pptx)
+- [Exercise Session 9](https://JasperVisterin.github.io/files/Oefenzitting 9.pptx)
 - [EPIC POST](https://jaspervisterin.github.io/posts/9-december)
 - [Blog Post Gradient](https://JasperVisterin.github.io/posts/gradient_visual)
 - [Blog Post Taylor-series](https://JasperVisterin.github.io/posts/taylor_series)
